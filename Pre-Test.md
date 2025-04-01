@@ -84,3 +84,9 @@ print(x)
 * **B. [1, 2, 3]**
 * C. (1, 2, 3)
 * D. <1, 2, 3>
+
+## 14. What is matplotlib.pyplot used for ?
+* A. Data cleaning
+* B. Image processing
+* **C. Data visualization**
+* D. Web scraping
