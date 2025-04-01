@@ -120,3 +120,9 @@ print(x)
 * **B. using parameterized queries with placeholders**
 * C. limiting user input length
 * D. encrypting the database
+
+## 20. What is the default port number for MySQL that should be used when connecting via Python ?
+* **A. 3306**
+* B. 5432
+* C. 1521
+* D. 1433
