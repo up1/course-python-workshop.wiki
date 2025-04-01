@@ -66,3 +66,9 @@ print(x)
 * B. It deletes the object
 * C. It prints class attributes
 * D. It imports the class
+
+## 11. What is a response code for "Create data success" ?
+* **A. 201**
+* B. 500
+* C. 200
+* D. 302
