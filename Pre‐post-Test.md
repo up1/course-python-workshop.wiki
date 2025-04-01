@@ -48,3 +48,9 @@ print(x)
 * B. Open file in append mode
 * **C. Open file for reading**
 * D. Deletes the file
+
+## 8. Which HTTP method is used for retrieving data from a REST API ?
+* A. POST
+* B. PUT
+* **C. GET**
+* D. DELETE
