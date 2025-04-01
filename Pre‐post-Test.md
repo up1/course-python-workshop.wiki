@@ -36,3 +36,9 @@ print(x)
 * **B. {0: 0, 1: 1, 2: 4}**
 * C. 0 1 2
 * D. [0, 1, 4]
+
+## 6. What is self in a Python class method ?
+* A. global variable
+* B. keyword to refer to parent class
+* **C. reference to the current instance**
+* D. decorator
