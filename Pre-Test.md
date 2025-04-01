@@ -98,7 +98,13 @@ print(x)
 * D. Calls the destructor of the base class
 
 ## 16. What is the primary difference between the PUT and POST HTTP methods ?
-* A. **PUT is idempotent; POST is not.**
-* B. POST is idempotent; PUT is not.
-* C. PUT is used for deleting resources; POST is used for creating resources.
-* D. There is no difference between PUT and POST.
+* A. **PUT is idempotent; POST is not**
+* B. POST is idempotent; PUT is not
+* C. PUT is used for deleting resources; POST is used for creating resources
+* D. There is no difference between PUT and POST
+
+## 17. What is the purpose of input validation in REST APIs ?
+* A. To ensure that the server responds quickly
+* **B. To verify that incoming data meets expected formats and constraints**
+* C. To authenticate users
+* D. To optimize database queries​
