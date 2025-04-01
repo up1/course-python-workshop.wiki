@@ -17,3 +17,13 @@
 * **B. 0, 1, 2, 3, 4**
 * C. 0, 1, 2, 3, 4, 5
 * D. 1, 2, 3, 4
+
+## 4. What is the output of the following ?
+```
+x = [i for i in range(3)]
+print(x)
+```
+* A. [1, 2, 3]
+* B. [0, 1, 2, 3]
+* **C. [0, 1, 2]**
+* D. 0 1 2
