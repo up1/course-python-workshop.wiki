@@ -27,3 +27,12 @@ print(x)
 * B. [0, 1, 2, 3]
 * **C. [0, 1, 2]**
 * D. 0 1 2
+
+## 5. What will this dictionary comprehension return ?
+```
+{i: i*i for i in range(3)}
+```
+* A. {1: 1, 2: 4, 3: 9}
+* **B. {0: 0, 1: 1, 2: 4}**
+* C. 0 1 2
+* D. [0, 1, 4]
