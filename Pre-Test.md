@@ -54,3 +54,9 @@ print(x)
 * B. PUT
 * **C. GET**
 * D. DELETE
+
+## 9. What is a class in Python ?
+* A. function
+* B. loop
+* **C. blueprint for creating objects**
+* D. package
