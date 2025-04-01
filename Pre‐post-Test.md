@@ -6,3 +6,9 @@
 * **C. my_var**
 * D. my var
 
+## 2. Which data type is immutable in Python ?
+* A. List
+* B. Dictionary
+* **C. Tuple**
+* D. Set
+
