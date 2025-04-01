@@ -114,3 +114,9 @@ print(x)
 * **B. mysql-connector-python**
 * C. MySQLdb
 * D. sqlalchemy
+
+## 19. How can you prevent SQL injection when using Python to interact with a MySQL database ?
+* A. using string concatenation to build queries
+* **B. using parameterized queries with placeholders**
+* C. limiting user input length
+* D. encrypting the database
