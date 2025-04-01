@@ -78,3 +78,9 @@ print(x)
 * B. Plotting graphs
 * **C. Numerical computation**
 * D. APIs
+
+## 13. Which of the following is a list in Python ?
+* A. {1, 2, 3}
+* **B. [1, 2, 3]**
+* C. (1, 2, 3)
+* D. <1, 2, 3>
