@@ -60,3 +60,9 @@ print(x)
 * B. loop
 * **C. blueprint for creating objects**
 * D. package
+
+## 10. What is the purpose of __init__() in a class ?
+* **A. It initializes the class**
+* B. It deletes the object
+* C. It prints class attributes
+* D. It imports the class
