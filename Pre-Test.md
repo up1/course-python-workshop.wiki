@@ -96,3 +96,9 @@ print(x)
 * B. Deletes the current instance
 * C. Returns the string representation of the object
 * D. Calls the destructor of the base class
+
+## 16. What is the primary difference between the PUT and POST HTTP methods ?
+* A. **PUT is idempotent; POST is not.**
+* B. POST is idempotent; PUT is not.
+* C. PUT is used for deleting resources; POST is used for creating resources.
+* D. There is no difference between PUT and POST.
