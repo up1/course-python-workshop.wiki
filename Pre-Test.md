@@ -90,3 +90,9 @@ print(x)
 * B. Image processing
 * **C. Data visualization**
 * D. Web scraping
+
+## 15. What does the super() function do in Python ?
+* **A. Calls the __init__ method of the base class**
+* B. Deletes the current instance
+* C. Returns the string representation of the object
+* D. Calls the destructor of the base class
