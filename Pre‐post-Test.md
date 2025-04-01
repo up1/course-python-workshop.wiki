@@ -42,3 +42,9 @@ print(x)
 * B. keyword to refer to parent class
 * **C. reference to the current instance**
 * D. decorator
+
+## 7. What does open('file.txt', 'r') do ?
+* A. Open file for writing
+* B. Open file in append mode
+* **C. Open file for reading**
+* D. Deletes the file
