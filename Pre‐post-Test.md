@@ -12,3 +12,8 @@
 * **C. Tuple**
 * D. Set
 
+## 3. What does the range(5) function return in a loop ?
+* A. 1, 2, 3, 4, 5
+* **B. 0, 1, 2, 3, 4**
+* C. 0, 1, 2, 3, 4, 5
+* D. 1, 2, 3, 4
