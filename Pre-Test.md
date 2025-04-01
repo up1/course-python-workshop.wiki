@@ -108,3 +108,9 @@ print(x)
 * **B. To verify that incoming data meets expected formats and constraints**
 * C. To authenticate users
 * D. To optimize database queries​
+
+## 18. Which Python library is officially provided by MySQL for database integration ?
+* A. pymysql
+* **B. mysql-connector-python**
+* C. MySQLdb
+* D. sqlalchemy
