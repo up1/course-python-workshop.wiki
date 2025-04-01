@@ -72,3 +72,9 @@ print(x)
 * B. 500
 * C. 200
 * D. 302
+
+## 12. What does NumPy primarily handle ?
+* A. Web scraping
+* B. Plotting graphs
+* **C. Numerical computation**
+* D. APIs
