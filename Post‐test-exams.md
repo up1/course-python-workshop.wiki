@@ -17,3 +17,13 @@
 * B. **is compares object identities; == compares values**
 * C. They are the same
 * D. is is used for strings; == is used for numbers
+
+## 4. What is the output of the following code ?
+```
+a = [1, 2, 3, 4]
+print(a[::2])
+```
+* A. [1, 2]
+* B. [2, 4]
+* C. **[1, 3]**
+* D. [1, 4]​
