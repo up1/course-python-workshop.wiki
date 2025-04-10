@@ -48,3 +48,9 @@ print(bool('False'))
 * B. A function that returns multiple values
 * C. A function that takes no arguments
 * D. A function defined inside a class
+
+## 8. How do you create a virtual environment in Python ?
+* A. **python -m venv env**
+* B. virtualenv env
+* C. pip install virtualenv
+* D. python create_env​
