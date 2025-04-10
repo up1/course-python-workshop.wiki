@@ -11,3 +11,9 @@
 * B. Using catch and finally blocks
 * C. Using do and while blocks
 * D. Using error and handle blocks
+
+## 3. What is the difference between `is` and `==` in Python ?
+* A. is compares values; == compares object identities
+* B. **is compares object identities; == compares values**
+* C. They are the same
+* D. is is used for strings; == is used for numbers
