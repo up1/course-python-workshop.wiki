@@ -1,6 +1,6 @@
 # Post-test exams
 
-## 1. 1. What is the primary difference between a list and a tuple in Python ?
+## 1. What is the primary difference between a list and a tuple in Python ?
 * A. Lists are immutable; tuples are mutable
 * B. **Lists are mutable; tuples are immutable**
 * C. Lists can contain different data types; tuples cannot
