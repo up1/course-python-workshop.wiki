@@ -78,3 +78,9 @@ print(bool('False'))
 * B. **By using parameterized queries with placeholders**
 * C. By limiting user input length
 * D. By encrypting the database
+
+## 13. In database design, what does the term "denormalization" refer to ?
+* A. The process of splitting a table into multiple tables
+* B. **The process of combining tables to improve read performance**
+* C. Removing all constraints from a table
+* D. Converting a database to a flat-file structure
