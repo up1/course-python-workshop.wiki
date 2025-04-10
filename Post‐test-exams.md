@@ -72,3 +72,9 @@ print(bool('False'))
 * B. **Organizing data to reduce redundancy and improve integrity**
 * C. Combining multiple tables into one
 * D. Removing all indexes from the database
+
+## 12. How can you prevent SQL injection when using Python to interact with a MySQL database ?
+* A. By using string concatenation to build queries
+* B. **By using parameterized queries with placeholders**
+* C. By limiting user input length
+* D. By encrypting the database
