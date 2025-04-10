@@ -86,13 +86,19 @@ print(bool('False'))
 * D. Converting a database to a flat-file structure
 
 ## 14. What is the role of an index in a database ?
-* A) To enforce referential integrity
-* B) **To improve the speed of data retrieval operations**
-* C) To store backup copies of data
-* D) To define relationships between tables
+* A. To enforce referential integrity
+* B. **To improve the speed of data retrieval operations**
+* C. To store backup copies of data
+* D. To define relationships between tables
 
 ## 15. Which of the following is a benefit of using Object-Relational Mapping (ORM) in Python ?
 * A. Direct execution of raw SQL queries
 * B. **Automatic translation between database tables and Python objects**
 * C. Improved performance over direct database connections
 * D. Elimination of the need for database migrations
+
+## 16. What is the purpose of input validation in REST APIs ?
+* A. To ensure that the server responds quickly
+* B. **To verify that incoming data meets expected formats and constraints**
+* C. To authenticate users
+* D. To optimize database queries
