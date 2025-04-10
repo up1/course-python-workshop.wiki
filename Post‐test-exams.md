@@ -54,3 +54,9 @@ print(bool('False'))
 * B. virtualenv env
 * C. pip install virtualenv
 * D. python create_env​
+
+## 9. What is the purpose of the super() function in Python ?
+* A. **To call the constructor of the parent class**
+* B. To return the superclass of the object
+* C. To determine the method resolution order
+* D. To access private attributes of the parent class
