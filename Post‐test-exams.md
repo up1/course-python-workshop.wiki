@@ -102,3 +102,15 @@ print(bool('False'))
 * B. **To verify that incoming data meets expected formats and constraints**
 * C. To authenticate users
 * D. To optimize database queries
+
+## 17. Which HTTP status code indicates that the client must authenticate itself to get the requested response ?
+* A. **401 Unauthorized**
+* B. 403 Forbidden
+* C. 404 Not Found
+* D. 400 Bad Request
+
+## 18. In RESTful design, what does it mean for an operation to be idempotent ?
+* A. The operation can be performed only once
+* B. **The operation has the same result regardless of how many times it is performed**
+* C. The operation cannot be undone
+* D. The operation requires authentication​
