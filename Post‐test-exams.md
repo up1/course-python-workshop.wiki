@@ -84,3 +84,9 @@ print(bool('False'))
 * B. **The process of combining tables to improve read performance**
 * C. Removing all constraints from a table
 * D. Converting a database to a flat-file structure
+
+## 14. What is the role of an index in a database ?
+* A) To enforce referential integrity
+* B) **To improve the speed of data retrieval operations**
+* C) To store backup copies of data
+* D) To define relationships between tables
