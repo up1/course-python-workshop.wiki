@@ -27,3 +27,9 @@ print(a[::2])
 * B. [2, 4]
 * C. **[1, 3]**
 * D. [1, 4]​
+
+## 5. What is the purpose of the __name__ variable in Python ?
+* A. To define the name of a function
+* B. **To check if the script is being run directly or imported as a module**
+* C. To specify the name of the Python file
+* D. To declare a global variable
