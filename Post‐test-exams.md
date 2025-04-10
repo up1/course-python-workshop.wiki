@@ -1,7 +1,13 @@
 # Post-test exams
 
-## 1. Which of the following is a valid Python variable name ?
-* A. 2nd_var
-* B. my-var
-* **C. my_var**
-* D. my var
+## 1. 1. What is the primary difference between a list and a tuple in Python ?
+* A. Lists are immutable; tuples are mutable
+* B. **Lists are mutable; tuples are immutable**
+* C. Lists can contain different data types; tuples cannot
+* D. Tuples consume more memory than lists
+
+## 2. How can you handle exceptions in Python ?
+* A. **Using try and except blocks**
+* B. Using catch and finally blocks
+* C. Using do and while blocks
+* D. Using error and handle blocks
