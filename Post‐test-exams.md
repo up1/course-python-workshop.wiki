@@ -62,7 +62,13 @@ print(bool('False'))
 * D. To access private attributes of the parent class
 
 ## 10. In Python, what is the purpose of the with statement when opening a file ?
-* A) To open a file and close it manually
-* B) **To open a file and automatically close it after the nested block of code**
-* C) To open multiple files simultaneously
-* D) To handle file exceptions
+* A. To open a file and close it manually
+* B. **To open a file and automatically close it after the nested block of code**
+* C. To open multiple files simultaneously
+* D. To handle file exceptions
+
+## 11. What is normalization in database design ?
+* A. The process of duplicating data across tables
+* B. **Organizing data to reduce redundancy and improve integrity**
+* C. Combining multiple tables into one
+* D. Removing all indexes from the database
