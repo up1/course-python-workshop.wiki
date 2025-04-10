@@ -90,3 +90,9 @@ print(bool('False'))
 * B) **To improve the speed of data retrieval operations**
 * C) To store backup copies of data
 * D) To define relationships between tables
+
+## 15. Which of the following is a benefit of using Object-Relational Mapping (ORM) in Python ?
+* A. Direct execution of raw SQL queries
+* B. **Automatic translation between database tables and Python objects**
+* C. Improved performance over direct database connections
+* D. Elimination of the need for database migrations
