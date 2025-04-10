@@ -33,3 +33,12 @@ print(a[::2])
 * B. **To check if the script is being run directly or imported as a module**
 * C. To specify the name of the Python file
 * D. To declare a global variable
+
+## 6. What is the output of the following code?
+```
+print(bool('False'))
+```
+* A. **True**
+* B. False
+* C. None
+* D. Error​
