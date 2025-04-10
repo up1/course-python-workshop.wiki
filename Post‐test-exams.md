@@ -60,3 +60,9 @@ print(bool('False'))
 * B. To return the superclass of the object
 * C. To determine the method resolution order
 * D. To access private attributes of the parent class
+
+## 10. In Python, what is the purpose of the with statement when opening a file ?
+* A) To open a file and close it manually
+* B) **To open a file and automatically close it after the nested block of code**
+* C) To open multiple files simultaneously
+* D) To handle file exceptions
