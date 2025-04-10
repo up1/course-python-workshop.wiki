@@ -114,3 +114,15 @@ print(bool('False'))
 * B. **The operation has the same result regardless of how many times it is performed**
 * C. The operation cannot be undone
 * D. The operation requires authentication​
+
+## 19. In RESTful API design, what is the recommended way to handle long-running operations ?
+* A. Use synchronous processing
+* B. **Return a 202 Accepted status with a link to check the status**
+* C. Increase the server timeout
+* D. Use multiple threads
+
+## 20. Which of the following is a common tool for testing RESTful APIs ?
+* A. Selenium
+* B. **Postman**
+* C. Jenkins
+* D. Docker
