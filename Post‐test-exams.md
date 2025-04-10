@@ -42,3 +42,9 @@ print(bool('False'))
 * B. False
 * C. None
 * D. Error​
+
+## 7. In Python, what is a lambda function ?
+* A. **A function with no name**
+* B. A function that returns multiple values
+* C. A function that takes no arguments
+* D. A function defined inside a class
