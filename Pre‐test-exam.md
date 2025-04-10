@@ -1,4 +1,4 @@
-# Pre and Post test
+# Pre-test exam
 
 ## 1. Which of the following is a valid Python variable name ?
 * A. 2nd_var
