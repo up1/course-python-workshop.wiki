@@ -2,4 +2,6 @@
 * FastAPI
 * Database with MySQL
 * Caching with Redis
-* Running with Docker
+* Testing
+  * Postman
+  * Pytest and [Pytest-mock](https://github.com/pytest-dev/pytest-mock/)
