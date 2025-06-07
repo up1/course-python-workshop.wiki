@@ -83,6 +83,36 @@ $uvicorn single_file:app --host 0.0.0.0 --port 8080
 
 
 ## 3. Testing with Pytest
+* [FastAPI Testing](https://fastapi.tiangolo.com/tutorial/testing/)
+```
+from fastapi.testclient import TestClient
+from single_file import app
+
+class TestUsersAPI:
+    
+    client = TestClient(app)
+
+    def test_success_with_insert_user(_self):
+        sample_user = {
+            "username": "testuser",
+            "password": "testpassword",
+            "email": "testemail"
+        }
+        response = _self.client.post("/users", json=sample_user)
+        assert response.status_code == 201
+        assert response.json() == {"message": "User inserted successfully"}
+
+    def test_success_with_get_all_users(_self):
+        response = _self.client.get("/users")
+        assert response.status_code == 200
+        assert isinstance(response.json(), list)
+        assert len(response.json()) > 0
+```
+
+Run test
+```
+$pytest
+```
 
 
 ## 4. Refactor or Improve structure
