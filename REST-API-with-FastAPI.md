@@ -116,3 +116,9 @@ $pytest
 
 
 ## 4. Refactor or Improve structure
+* Single Responsibility Principle
+
+
+## 5. Improve performance
+* Use connection pool for database connection
+  * [MySQL](https://dev.mysql.com/doc/connector-python/en/connector-python-connection-pooling.html)
