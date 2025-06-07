@@ -79,6 +79,7 @@ $uvicorn single_file:app --host 0.0.0.0 --port 8080
 
 
 ## 2. Testing with Postman
+* Run postman in command line with [newman](https://www.npmjs.com/package/newman)
 
 
 ## 3. Testing with Pytest
