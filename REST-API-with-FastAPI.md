@@ -13,6 +13,8 @@ fastapi
 uvicorn 
 pydantic 
 mysql-connector-python
+
+pytest
 ```
 
 ## 1. CRUD appplication
