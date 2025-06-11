@@ -34,4 +34,6 @@ def test_say_hi():
 ## Run
 ```
 $pytest
+
+$pytest hello_test.py 
 ```
