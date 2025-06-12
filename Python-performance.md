@@ -1,5 +1,6 @@
 # Python performance
 * https://wiki.python.org/moin/TimeComplexity
+* https://labex.io/tutorials/python-how-to-efficiently-manage-large-python-lists-417804
 
 ## Example code
 ```
