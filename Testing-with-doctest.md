@@ -1,5 +1,6 @@
 # Testing with doctest
 * https://docs.python.org/3/library/doctest.html
+* https://docs.python.org/3/library/pydoc.html
 
 
 ### File `demo.py`
