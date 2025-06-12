@@ -35,3 +35,8 @@ $python demo.py -v
 0 passed.
 Test passed.
 ```
+
+### Run with PyDoc
+```
+$pydoc -p 1234
+```
