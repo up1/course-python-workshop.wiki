@@ -32,19 +32,18 @@ Database connection
 import sqlite3
 def create_connection():
     """Create a database connection to the SQLite database."""
-    conn = sqlite3.connect("users.db")
-    return conn
+    con = sqlite3.connect("users.db")  # Use in-memory database for testing
 
-# Create table if it doesn't exist
-con = create_connection()
-con.execute('''
-CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    username TEXT UNIQUE NOT NULL,
-    password TEXT NOT NULL,
-    email TEXT NOT NULL
-)''')
-con.commit()
+    # DROP and Create table if it doesn't exist
+    con.execute('''
+    CREATE TABLE IF NOT EXISTS users (
+        id INTEGER PRIMARY KEY AUTOINCREMENT,
+        username TEXT UNIQUE NOT NULL,
+        password TEXT NOT NULL,
+        email TEXT NOT NULL
+    )''')
+    con.commit()
+    return con
 ```
 
 Develop API
@@ -85,6 +84,13 @@ def get_user(id: str):
         return {"id": user[0], "username": user[1], "password": user[2], "email": user[3]}
     else:
         raise HTTPException(status_code=404, detail="User not found")
+
+@app.get("/users/")
+def get_all_users():
+    con = create_connection()
+    cursor = con.execute('''SELECT id, username, password, email FROM users''')
+    users = cursor.fetchall()
+    return [{"id": user[0], "username": user[1], "password": user[2], "email": user[3]} for user in users]
 
 ```
 
