@@ -1,7 +1,7 @@
 # REST API with FastAPI
 * FastAPI
 * Data validation with [Pydantic](https://docs.pydantic.dev/)
-* Database with SQLite
+* Database with [SQLite](https://docs.python.org/3/library/sqlite3.html)
 * Testing
   * Postman
   * Pytest
