@@ -136,7 +136,7 @@ class TestUsersAPI:
 
 Run test
 ```
-$pytest
+$pytest -v
 ```
 
 Run with [code coverage](https://coverage.readthedocs.io/)
