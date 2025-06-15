@@ -1,8 +1,7 @@
 # REST API with FastAPI
 * FastAPI
 * Data validation with [Pydantic](https://docs.pydantic.dev/)
-* Database with MySQL
-* Caching with Redis
+* Database with SQLite
 * Testing
   * Postman
   * Pytest and [Pytest-mock](https://github.com/pytest-dev/pytest-mock/)
