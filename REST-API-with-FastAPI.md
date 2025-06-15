@@ -12,6 +12,7 @@ fastapi
 uvicorn 
 pydantic 
 pytest
+coverage
 ```
 
 ## 1. CRUD appplication
@@ -105,13 +106,18 @@ List of URLs
 * [FastAPI Testing](https://fastapi.tiangolo.com/tutorial/testing/)
 ```
 from fastapi.testclient import TestClient
-from single_file import app
+from step01 import app, create_connection
 
 class TestUsersAPI:
     
     client = TestClient(app)
 
     def test_success_with_insert_user(_self):
+        # Delete all existing users to ensure a clean state for testing
+        con = create_connection()
+        con.execute('DELETE FROM users')
+        con.commit()
+        # Sample user data for testing
         sample_user = {
             "username": "testuser",
             "password": "testpassword",
@@ -119,7 +125,7 @@ class TestUsersAPI:
         }
         response = _self.client.post("/users", json=sample_user)
         assert response.status_code == 201
-        assert response.json() == {"message": "User inserted successfully"}
+        assert response.json() == {"message": "User created successfully"}
 
     def test_success_with_get_all_users(_self):
         response = _self.client.get("/users")
@@ -133,6 +139,11 @@ Run test
 $pytest
 ```
 
+Run with [code coverage](https://coverage.readthedocs.io/)
+```
+$coverage run -m pytest
+$coverage report -m
+```
 
 ## 4. Refactor or Improve structure
 * Single Responsibility Principle
