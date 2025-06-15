@@ -11,8 +11,6 @@
 fastapi
 uvicorn 
 pydantic 
-mysql-connector-python
-
 pytest
 ```
 
