@@ -28,48 +28,63 @@ class DBModel(BaseModel):
 
 Database connection
 ```
-mydb = mysql.connector.connect(
-    host="localhost",
-    user="user01",
-    password="password01",
-    database="my_database"
-)
+import sqlite3
+def create_connection():
+    """Create a database connection to the SQLite database."""
+    conn = sqlite3.connect("users.db")
+    return conn
 
-# Create a cursor object
-cursor = mydb.cursor()
+# Create table if it doesn't exist
+con = create_connection()
+con.execute('''
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    username TEXT UNIQUE NOT NULL,
+    password TEXT NOT NULL,
+    email TEXT NOT NULL
+)''')
+con.commit()
 ```
 
-Develope API
+Develop API
 ```
+# Create REST API with FastAPI
+from fastapi import FastAPI, HTTPException
 app = FastAPI()
 
-# Get all users
-@app.get("/users", status_code=status.HTTP_200_OK)
-def select_users():
-    select_query = "SELECT * FROM users"
-    cursor.execute(select_query)
-    results = cursor.fetchall()
-    return results
-
-# Create a new user
-@app.post("/users", status_code=status.HTTP_201_CREATED)
-def insert_user(user: DBModel):
-    # Hash the password using SHA-256
-    hashed_password = hashlib.sha256(user.password.encode()).hexdigest()
-
-    insert_query = """
-    INSERT INTO users (username, password, email)
-    VALUES (%s, %s, %s)
-    """
-    values = (user.username, hashed_password, user.email)
-
+@app.post("/users/")
+def create_user(user: DBModel):
+    # password with sha256
+    import hashlib
+    user.password = hashlib.sha256(user.password.encode()).hexdigest()
+    # Check if the user already exists
+    con = create_connection()
+    cursor = con.execute('''
+    SELECT * FROM users WHERE username = ?''', (user.username,))
+    if cursor.fetchone():
+        raise HTTPException(status_code=400, detail="Username already exists")
+    # Insert the new user into the database
     try:
-        cursor.execute(insert_query, values)
-        mydb.commit()
-    except mysql.connector.Error as err:
-        raise HTTPException(status_code=400, detail=f"Error: {err}")
+        con.execute('''
+        INSERT INTO users (username, password, email)
+        VALUES (?, ?, ?)''', (user.username, user.password, user.email))
+        con.commit()
+        return {"message": "User created successfully"}
+    except sqlite3.IntegrityError:
+        raise HTTPException(status_code=400, detail="Username already exists")
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
+    
+@app.get("/users/{id}")
+def get_user(id: str):
+    con = create_connection()
+    cursor = con.execute('''SELECT id, username, password, email FROM users WHERE id = ?''', (id,))
+    user = cursor.fetchone()
+    if user:
+        return {"id": user[0], "username": user[1], "password": user[2], "email": user[3]}
+    else:
+        raise HTTPException(status_code=404, detail="User not found")
 
-    return {"message": "User inserted successfully"}
 ```
 
 Run
