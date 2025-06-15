@@ -4,7 +4,7 @@
 * Database with SQLite
 * Testing
   * Postman
-  * Pytest and [Pytest-mock](https://github.com/pytest-dev/pytest-mock/)
+  * Pytest
 
 ## 0. Dependencies of project
 ```
