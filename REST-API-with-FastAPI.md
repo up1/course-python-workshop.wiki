@@ -52,7 +52,7 @@ Develop API
 from fastapi import FastAPI, HTTPException
 app = FastAPI()
 
-@app.post("/users/")
+@app.post("/users/", status_code=201)
 def create_user(user: DBModel):
     # password with sha256
     import hashlib
