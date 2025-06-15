@@ -74,9 +74,12 @@ def insert_user(user: DBModel):
 
 Run
 ```
-$uvicorn single_file:app --host 0.0.0.0 --port 8080
+$fastapi dev step01.py
 ```
 
+List of URLs
+* Server started at http://127.0.0.1:8000
+* Documentation at http://127.0.0.1:8000/docs
 
 
 ## 2. Testing with Postman
