@@ -158,3 +158,24 @@ $coverage report -m
 ## 5. Improve performance
 * Use connection pool for database connection
   * [MySQL](https://dev.mysql.com/doc/connector-python/en/connector-python-connection-pooling.html)
+
+
+## More
+Get data from HTTP Request Header
+```
+@app.post("/auth/token")
+# token from header 
+async def get_token(authorization: str | None = Header(None),):
+    if authorization is None:
+        return {"error": "Authorization header is missing"}
+    
+    print(f"Authorization header: {authorization}")
+    #expire time = current time + 1 hour
+    expire_time = datetime.now() + timedelta(hours=1)
+    expire_time = expire_time.strftime("%Y-%m-%d %H:%M:%S%z")
+    jwt_token = generate_jwt_token("123", expire_time)
+    return {
+        "expire": expire_time,
+        "token": jwt_token,
+    }
+```
