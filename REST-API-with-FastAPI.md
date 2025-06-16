@@ -32,7 +32,7 @@ Database connection
 import sqlite3
 def create_connection():
     """Create a database connection to the SQLite database."""
-    con = sqlite3.connect("users.db")  # Use in-memory database for testing
+    con = sqlite3.connect("users.db")  
 
     # DROP and Create table if it doesn't exist
     con.execute('''
