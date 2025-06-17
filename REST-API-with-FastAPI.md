@@ -179,3 +179,20 @@ async def get_token(authorization: str | None = Header(None),):
         "token": jwt_token,
     }
 ```
+
+Generate token with JWT
+
+```
+import jwt
+from datetime import datetime, timedelta
+def generate_jwt_token(user_id: str, expire_time: str) -> str:
+    secret_key = "your_secret_key"  # Replace with your actual secret key
+    payload = {
+        "user_id": 123,
+        "username": "johndoe",
+        "exp": datetime.now() + timedelta(hours=1),  # Token expiration time
+    }
+
+    token = jwt.encode(payload, secret_key, algorithm="HS256")
+    return token
+```
