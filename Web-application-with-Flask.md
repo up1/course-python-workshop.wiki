@@ -39,3 +39,53 @@ Open URL in web browser
 * http://127.0.0.1:5000
 
 ## 3. Working with [HTML Template](https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates)
+
+Create file `templates/game.html`
+```
+<!doctype html>
+<html>
+  <head><title>Tic Tac Toe</title></head>
+  <body>
+    <h1>{{msg}}</h1>
+    <form action="" method="POST">
+      <table>
+        {% for j in range(0, 3) %}
+        <tr>
+          {% for i in range(0, 3) %}
+          <td>
+            <button type="submit" name="choice" value="{{j*3+i+1}}">
+            </button>
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </table>
+      <button type="submit" name="reset">Start Over</button>
+    </form>
+  </body>
+</html>
+```
+
+Create file web_02.py
+```
+from flask import Flask, render_template, request
+
+app = Flask(__name__)
+
+@app.route("/", methods=["GET", "POST"])
+def startGame():
+    if request.method == "POST":
+        # Handle the game logic here
+        choice = request.form.get("choice")
+        print(f"Player chose: {choice}")
+        
+    return render_template("game.html", msg="Welcome to Tic Tac Toe!")
+```
+
+Run
+```
+$flask --app web_02 run
+```
+
+Open URL in web browser
+* http://127.0.0.1:5000
