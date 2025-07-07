@@ -55,6 +55,7 @@ Create file `templates/game.html`
           {% for i in range(0, 3) %}
           <td>
             <button type="submit" name="choice" value="{{j*3+i+1}}">
+            -
             </button>
           </td>
           {% endfor %}
