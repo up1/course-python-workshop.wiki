@@ -37,3 +37,5 @@ $flask --app web_01 run
 
 Open URL in web browser
 * http://127.0.0.1:5000
+
+## 3. Working with [HTML Template](https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates)
