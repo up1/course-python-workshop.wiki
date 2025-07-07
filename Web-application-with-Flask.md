@@ -150,3 +150,7 @@ def startGame():
 if __name__ == "__main__":
     app.run(debug=True, port=5000)
 ```
+
+## 5. Try by yourself
+* Play with 2 player (O, X)
+* Check winner
