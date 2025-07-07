@@ -91,3 +91,62 @@ $flask --app web_02 run
 
 Open URL in web browser
 * http://127.0.0.1:5000
+
+## 4. Working with Game and Table class
+* Create Game
+* Create Table
+  * Initial slots= []
+* Show slots in HTML template
+
+Edit file `templates/game.html`
+```
+<!doctype html>
+<html>
+  <head><title>Tic Tac Toe</title></head>
+  <body>
+    <h1>{{msg}}</h1>
+    <form action="" method="POST">
+      <table>
+        {% for row in range(0, 3) %}
+        <tr>
+          {% for col in range(0, 3) %}
+          <td>
+            <button type="submit" name="choice" value="{{row*3+col+1}}">
+            {{ slots[row][col] }}
+            </button>
+          </td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </table>
+      <button type="submit" name="reset">Start Over</button>
+    </form>
+  </body>
+</html>
+```
+
+Edit file `web_02.py`
+```
+from flask import Flask, render_template, request
+from game import Game
+
+app = Flask(__name__)
+# Initialize the game
+app.config['game'] = Game()
+
+@app.route("/", methods=["GET", "POST"])
+def startGame():
+    if "choice" in request.form:
+        request.form = request.form.to_dict()
+        # Handle the game logic here
+        choice = request.form.get("choice")
+        print(f"Player chose: {choice}")
+        app.config['game'].play(int(choice), "x")
+    if "reset" in request.form:
+        app.config['game'] = Game()
+        app.config['game'].start()
+
+    return render_template("game.html", msg="Welcome to Tic Tac Toe!", slots=app.config['game'].table.slots)
+if __name__ == "__main__":
+    app.run(debug=True, port=5000)
+```
