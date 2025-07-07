@@ -39,6 +39,7 @@ Open URL in web browser
 * http://127.0.0.1:5000
 
 ## 3. Working with [HTML Template](https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates)
+* Initial Game board
 
 Create file `templates/game.html`
 ```
