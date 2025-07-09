@@ -1,5 +1,7 @@
 # Working with Database
 * [SQLite with Python](https://docs.python.org/3/library/sqlite3.html)
+* Improve performance
+* Improve code with try-finally or with
 
 ```
 # Create table token by user with sqlite3
